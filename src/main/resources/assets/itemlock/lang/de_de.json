@@ -1,0 +1,14 @@
+{
+	"item.itemLock.cantDrop": "☆ Gegenst. fallen lassen unmöglich; unbenutzbar wenn:",
+	"item.itemLock.cantMove": "★ Gegenst. bewegen unmöglich; unbenutzbar wenn:",
+	"item.itemLock.hoverText.cantBe.moved": "bewegt",
+	"item.itemLock.hoverText.cantBe.dropped": "fallen gelassen",
+	"item.itemLock.hoverText.cantBe.removed": "entfernt",
+	"item.itemLock.hoverText.cantBe.craftedWith": "hergestellt mit",
+	"item.itemLock.hoverText.entry": "- %s",
+	"item.itemLock.popupNotice.cantDrop": "☆ Gegenstände können nicht fallen gelassen werden; nicht benutzbar wenn: fallen gelassen, entfernt, hergestellt mit",
+	"item.itemLock.popupNotice.cantMove": "★ Gegenstände können nicht bewegt werden; nicht benutzbar wenn: bewegt, fallen gelassen, entfernt, hergestellt mit",
+	"item.itemLock.keepOnDeath": "Dieser Gegenstand geht beim Tod nicht verloren.",
+	"gamerule.itemlock.show_tags": "Gegenstandssperre anzeigen",
+	"gamerule.itemlock.show_tags.description": "Wie showtags in der Bedrock Edition: Ist die Regel aus, werden die roten/gelben Sperr-Dreiecke, der dunkle Slot-Hintergrund und die Tooltip-Zeilen für Gegenstandssperre und Behalten beim Tod ausgeblendet. Die Gegenstände funktionieren weiter."
+}

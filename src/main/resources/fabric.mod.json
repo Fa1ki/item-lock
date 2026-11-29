@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "itemlock",
+	"version": "${version}",
+	"name": "Item Lock",
+	"description": "Bedrock Edition's item_lock and keep_on_death for Java Edition: lock_in_inventory and lock_in_slot through the itemlock:item_lock data component with Bedrock's red/yellow lock indicators, plus itemlock:keep_on_death.",
+	"authors": [],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/itemlock/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"adapter": "kotlin",
+				"value": "dev.itemlock.ItemLock"
+			}
+		],
+		"client": [
+			{
+				"adapter": "kotlin",
+				"value": "dev.itemlock.client.ItemLockClient"
+			}
+		]
+	},
+	"mixins": [
+		"itemlock.mixins.json",
+		{
+			"config": "itemlock.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": ">=1.14.2+kotlin.2.4.21"
+	}
+}

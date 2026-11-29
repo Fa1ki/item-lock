@@ -1,0 +1,32 @@
+{
+	"required": true,
+	"package": "dev.itemlock.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"AbstractChestedHorseMixin",
+		"AbstractContainerMenuMixin",
+		"AbstractHorseMixin",
+		"AllayMixin",
+		"ArmorStandMixin",
+		"BlockStateBaseMixin",
+		"BundleContentsMutableMixin",
+		"EquippableMixin",
+		"InventoryMixin",
+		"ItemFrameMixin",
+		"MerchantMenuMixin",
+		"PiglinMixin",
+		"PlayerMixin",
+		"ServerGamePacketListenerImplMixin",
+		"ServerPlayerMixin",
+		"SlotMixin",
+		"StackedItemContentsMixin",
+		"SulfurCubeMixin",
+		"WolfMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

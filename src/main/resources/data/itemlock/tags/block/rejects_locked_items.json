@@ -1,0 +1,14 @@
+{
+	"replace": false,
+	"values": [
+		"minecraft:flower_pot",
+		"#minecraft:campfires",
+		"minecraft:lectern",
+		"minecraft:chiseled_bookshelf",
+		"minecraft:decorated_pot",
+		"#minecraft:wooden_shelves",
+		"minecraft:jukebox",
+		"minecraft:composter",
+		"minecraft:cake"
+	]
+}

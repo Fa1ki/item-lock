@@ -1,0 +1,14 @@
+{
+	"item.itemLock.cantDrop": "☆ Can't Drop Items can't be:",
+	"item.itemLock.cantMove": "★ Can't Move Items can't be:",
+	"item.itemLock.hoverText.cantBe.moved": "moved",
+	"item.itemLock.hoverText.cantBe.dropped": "dropped",
+	"item.itemLock.hoverText.cantBe.removed": "removed",
+	"item.itemLock.hoverText.cantBe.craftedWith": "crafted with",
+	"item.itemLock.hoverText.entry": "- %s",
+	"item.itemLock.popupNotice.cantDrop": "☆ Can't Drop Items can't be: dropped, removed, crafted with",
+	"item.itemLock.popupNotice.cantMove": "★ Can't Move Items can't be: moved, dropped, removed, crafted with",
+	"item.itemLock.keepOnDeath": "This item is not lost on death",
+	"gamerule.itemlock.show_tags": "Show item lock indicators",
+	"gamerule.itemlock.show_tags.description": "Like Bedrock's showtags: when off, the red/yellow lock triangles, the locked slot background and the item lock and keep on death tooltip lines are hidden. The items keep working."
+}
